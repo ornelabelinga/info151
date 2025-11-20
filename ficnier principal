@@ -1,0 +1,5 @@
+public class hello world{
+    public staric void main(String[] args){
+      system.out.println("hello wordl);
+    }
+}
